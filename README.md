@@ -1,0 +1,2 @@
+# Shocktale
+Narrator Is King
